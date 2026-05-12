@@ -9,6 +9,8 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@loaders.gl/core": "^4.4.1",
+    "@loaders.gl/las": "^4.4.1",
     "@react-three/drei": "^10.0.4",
     "@react-three/fiber": "^9.1.2",
     "@thatopen/components": "^3.3.3",
